@@ -190,7 +190,7 @@ Every mistake below is now a permanent lesson:
 - [ ] 📊 Build a dashboard on top of the gold star schema
 - [ ] 🤖 Turn the dimension notebooks into parameterized jobs (no copy-paste per table)
 - [ ] 🧬 Extend to SCD-2 dimensions with current/expired flags
-- [ https://deepwiki.com/badge.svg] 🔭[![Ask DeepWiki]](https://deepwiki.com/rajupatel07/flightsDE)
+- [ ] 🔭[![Ask DeepWiki]](https://deepwiki.com/rajupatel07/flightsDE)
 
 ---
 
